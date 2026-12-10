@@ -1,4 +1,4 @@
-FROM owncloud/ubuntu:22.04@sha256:872b791ab2d46d2ea6c8f3f52889fdd6846ff91c560379ec4ebd2985f56db9cc
+FROM owncloud/ubuntu:24.04@sha256:07e4b8948bfecf7f37ceb91084d2681de762b40aa6c192ca084aeb48ea86733e
 
 LABEL maintainer="ownCloud GmbH <devops@owncloud.com>" \
   org.opencontainers.image.title="ownCloud CI NodeJS" \
